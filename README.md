@@ -4,11 +4,9 @@
 sendiri untuk membuka banyak akun Muse dalam satu aplikasi. Tiap akun
 login sendiri-sendiri dan tetap login saat pindah akun.
 
-![Banner AkunDeck](banner-repo.png)
-
 ## Cara pasang di HP
 
-1. Download file `muse-multi-akun.apk` ke HP Android kamu.
+1. Download file `akundeck.apk` ke HP Android kamu.
 2. Ketuk file-nya untuk memasang. Kalau muncul peringatan "aplikasi tidak
    dikenal / Play Protect", itu normal untuk aplikasi di luar Play Store —
    pilih **Tetap pasang**.
@@ -196,7 +194,8 @@ lebih kecil dari sebelumnya, jadi lebih banyak akun muat dalam satu layar.
   disclaimer **Bukan aplikasi resmi Meta** di Setelan/Tentang, tab
   Privasi, dan README ini. Package name dan tanda tangan tidak berubah,
   jadi update menimpa tetap aman dan data/login tidak hilang. Nama file
-  APK juga tetap `muse-multi-akun.apk` agar update menimpa seperti biasa.
+  APK kini `akundeck.apk` (tanpa suffix versi) agar update menimpa
+  seperti biasa.
 - **Statistik pemakaian lokal** — tiap kartu akun menunjukkan kapan
   terakhir dibuka dan berapa kali dibuka (contoh: "dibuka 2 jam lalu •
   dibuka 12x"), dan pilihan urutan bertambah **Paling sering dibuka**.
