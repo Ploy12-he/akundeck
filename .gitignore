@@ -1,0 +1,7 @@
+# Rahasia & hasil build - jangan pernah masuk repo publik
+keystore.jks
+*.jks
+.keystore-pass
+build/
+*.apk
+*.apk.idsig

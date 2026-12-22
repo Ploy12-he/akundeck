@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- AkunDeck: tumpukan kartu akun, Desain B biru elektrik -->
+    <!-- kartu belakang -->
+    <path android:fillColor="#0EA5D8"
+        android:pathData="M44,20 h30 a9,9 0 0 1 9,9 v38 a9,9 0 0 1 -9,9 h-30 a9,9 0 0 1 -9,-9 v-38 a9,9 0 0 1 9,-9 z"/>
+    <!-- kartu tengah -->
+    <path android:fillColor="#1668D9"
+        android:pathData="M35,28 h30 a9,9 0 0 1 9,9 v38 a9,9 0 0 1 -9,9 h-30 a9,9 0 0 1 -9,-9 v-38 a9,9 0 0 1 9,-9 z"/>
+    <!-- kartu depan -->
+    <path android:fillColor="#2E9BFF"
+        android:pathData="M26,36 h30 a9,9 0 0 1 9,9 v38 a9,9 0 0 1 -9,9 h-30 a9,9 0 0 1 -9,-9 v-38 a9,9 0 0 1 9,-9 z"/>
+    <!-- avatar akun di kartu depan -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M41,53 m-6.5,0 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M28.5,76 a12.5,9.5 0 0 1 25,0 z"/>
+    <!-- garis nama di kartu depan -->
+    <path android:fillColor="#BFE3FF"
+        android:pathData="M30,83 h22 a2,2 0 0 1 0,4 h-22 a2,2 0 0 1 0,-4 z"/>
+    <!-- titik status login, berbingkai gelap agar terbaca -->
+    <path android:fillColor="#05070A"
+        android:pathData="M62,42 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/>
+    <path android:fillColor="#34D399"
+        android:pathData="M62,42 m-4.2,0 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0"/>
+</vector>

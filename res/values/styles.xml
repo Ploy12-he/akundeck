@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_jendela</item>
+        <item name="android:statusBarColor">#05070A</item>
+        <item name="android:navigationBarColor">#0A0B0E</item>
+        <item name="android:colorAccent">#2E9BFF</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:alertDialogTheme">@style/DialogTema</item>
+    </style>
+
+    <style name="DialogTema" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:colorAccent">#2E9BFF</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#9AA3B2</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="AppThemeTerang" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_jendela_terang</item>
+        <item name="android:statusBarColor">#F2F6FC</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#1E7BFF</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:alertDialogTheme">@style/DialogTemaTerang</item>
+    </style>
+
+    <style name="DialogTemaTerang" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_dialog_terang</item>
+        <item name="android:colorAccent">#1E7BFF</item>
+        <item name="android:textColorPrimary">#101828</item>
+        <item name="android:textColorSecondary">#667085</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>
